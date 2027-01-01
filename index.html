@@ -3,5 +3,9 @@
 <style>html,body{margin:0;background:#000;overflow:hidden;font-family:sans-serif}
 #enter{position:fixed;left:50%;bottom:32px;transform:translateX(-50%);padding:16px 32px;font-size:18px;border:0;border-radius:8px;background:#ffb020;color:#111}
 #who{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);padding:12px;font-size:18px;border:0;border-radius:8px;text-align:center;width:220px}
-#enter:disabled{background:#555;color:#ddd}</style></head>
-<body><input id="who" maxlength="12" placeholder="Monkey name" aria-label="Monkey name"><button id="enter" disabled>Loading</button><script>const who=document.getElementById("who");try{who.value=localStorage.getItem("krill-name")||""}catch{}who.oninput=()=>{try{localStorage.setItem("krill-name",who.value)}catch{}}</script><script src="game.js?v=22"></script></body></html>
+#enter:disabled{background:#555;color:#ddd}
+#online{position:fixed;left:50%;top:16px;transform:translateX(-50%);width:min(92vw,360px);box-sizing:border-box;padding:14px;border-radius:12px;background:#16191dee;color:#eee;text-align:center;font-size:14px}
+#online button{padding:10px 14px;font-size:16px;border:0;border-radius:8px;background:#3fd8ff;color:#08141a;margin:4px}
+#online input{padding:10px;font-size:16px;border:0;border-radius:8px;width:130px;text-align:center;text-transform:uppercase}
+#code{font-size:30px;font-weight:bold;letter-spacing:4px;color:#ffd34d;min-height:8px}</style></head>
+<body><div id="online"><b>Play with friends</b><br><button id="create">Create room</button><br><input id="joincode" maxlength="6" placeholder="CODE" aria-label="Room code" autocomplete="off"><button id="join">Join room</button><div id="status" role="status"></div><div id="code"></div><div>Only share a code with friends you know in real life. People in your room can find your IP address. <a href="privacy.html" style="color:#9fe8ff">Privacy</a></div></div><input id="who" maxlength="12" placeholder="Monkey name" aria-label="Monkey name"><button id="enter" disabled>Loading</button><script>const who=document.getElementById("who");try{who.value=localStorage.getItem("krill-name")||""}catch{}who.oninput=()=>{try{localStorage.setItem("krill-name",who.value)}catch{}}</script><script src="game.js?v=23"></script></body></html>
